@@ -1,0 +1,20 @@
+{
+  "name": "texttest",
+  "package": "TextTest",
+  "version": "1.0.0",
+  "title": "مكتبة texttest — مكتبة texttestlib للغة APL للغة APL",
+  "description": "مكتبة texttestlib للغة APL. كلمات عربية للغة APL تلف حزمة texttestlib.",
+  "entry": "texttest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "TextTest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "texttest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-texttest"
+}
