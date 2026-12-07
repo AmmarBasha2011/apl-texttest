@@ -2,7 +2,7 @@
   "name": "texttest",
   "package": "TextTest",
   "version": "1.0.0",
-  "title": "مكتبة texttest — مكتبة texttestlib للغة APL للغة APL",
+  "title": "مكتبة texttest للغة APL",
   "description": "مكتبة texttestlib للغة APL. كلمات عربية للغة APL تلف حزمة texttestlib.",
   "entry": "texttest_funcs.py",
   "license": "PSF-2.0",
